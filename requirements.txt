@@ -1,0 +1,7 @@
+vtk
+torch
+pydicom
+pillow
+numpy
+SimpleITK
+scikit-image
